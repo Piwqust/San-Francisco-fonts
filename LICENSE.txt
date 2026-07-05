@@ -1,0 +1,41 @@
+SAN FRANCISCO FONTS — LICENSE NOTICE
+====================================
+
+The font software in this repository (Apple's "San Francisco" typefaces:
+SF Pro, SF Compact, and SF Mono, together with all generated static instances)
+is the property of Apple Inc. and is protected by copyright:
+
+    © 2015–2025 Apple Inc. All rights reserved.  (SF Pro / SF Compact)
+    © 2016–2022 Apple Inc. All rights reserved.  (SF Mono)
+
+These fonts are NOT open source. They are licensed by Apple, not sold, and are
+distributed by Apple only through the Apple Developer program at
+https://developer.apple.com/fonts/ . Your use of them is governed by Apple's
+official font license agreement, which accompanies that download. That
+agreement is the authoritative and controlling document; the summary below is
+provided only for convenience and does not replace or modify it.
+
+Summary of Apple's font license terms
+--------------------------------------
+Under Apple's license you may generally:
+  • Use the fonts to create mock-ups of user interfaces for software products
+    that run on Apple's operating systems (iOS, iPadOS, macOS, tvOS, watchOS,
+    visionOS).
+
+Under Apple's license you generally may NOT:
+  • Redistribute the fonts.
+  • Modify, rename, or reverse-engineer the font software.
+  • Use the fonts in products, apps, logos, or interfaces that are not running
+    on an Apple platform.
+  • Embed the fonts except as expressly permitted (several faces in this
+    package carry a "Preview & Print" embedding restriction).
+
+Redistribution notice
+---------------------
+Publishing these fonts in a public repository is a form of redistribution and
+may be inconsistent with Apple's license. This repository is provided for
+personal/convenience use. If you want to be fully compliant, download the fonts
+directly from https://developer.apple.com/fonts/ instead.
+
+For the full, binding terms, see the license agreement provided by Apple with
+the official font downloads.
