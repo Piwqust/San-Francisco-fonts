@@ -1,4 +1,4 @@
-# San Francisco — Apple's System Fonts (for Windows)
+# San Francisco — Apple's System Fonts
 
 Apple's **San Francisco** typefaces — **SF Pro**, **SF Compact**, and
 **SF Mono** — packaged and verified for installation on Windows. These are the
